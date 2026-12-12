@@ -38,6 +38,7 @@ Fingerprint: 8c:63:18:e4:c1:ea:71:a2:92:71:98:92:7c:25:43:13
 | [librewolf](https://librewolf.net) | Community-maintained fork of Firefox, focused on privacy, security and freedom |
 | [luciole](https://github.com/noctalia-dev/luciole) | Native Wayland file manager using Noctalia rendering and controls |
 | [ly](https://codeberg.org/fairyglade/ly) | Lightweight TUI display manager |
+| [mission-center](https://missioncenter.io) | System monitor for CPU, memory, disk, network and GPU usage |
 | [noctalia](https://github.com/noctalia-dev/noctalia) | Sleek, customizable desktop shell crafted for Wayland |
 | [noctalia-greeter](https://github.com/noctalia-dev/noctalia-greeter) | Minimal greetd greeter matching the look and feel of Noctalia Shell |
 | [opencode](https://opencode.ai) | Open source AI coding agent (CLI/TUI) |
